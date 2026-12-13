@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/gulp",
-  "version": "1.1.431",
+  "version": "1.1.432",
   "description": "The streaming build system",
   "keywords": [
     "build",
